@@ -1,1 +1,1 @@
-Welcome to the GPSAndroid wiki!
+Welcome to the GPSAndroid wiki! Here we will post our meeting minutes. 
