@@ -1,1 +1,6 @@
-## Welcome to the GPSAndroid wiki!
+## Group 2 Team Members 
+Victoria Tarver 
+Sara Abdallah 
+Abida Hussain 
+Eric Horlocker 
+Ali Belkasri 
