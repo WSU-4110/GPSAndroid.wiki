@@ -1,5 +1,5 @@
 ## Sprint 1: 
-FR1.MAP
+* FR1.MAP
 
 
 
@@ -12,3 +12,4 @@ FR1.MAP
 * FR9. Current Location 
 
 ## Sprint 3: 
+
