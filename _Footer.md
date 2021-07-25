@@ -1,4 +1,4 @@
-Group 2 Team Members 
+### Group 2 Team Members 
 
 * Victoria Tarver 
 * Sara Abdallah 
