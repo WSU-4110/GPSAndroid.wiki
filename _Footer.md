@@ -1,4 +1,7 @@
-### Group 2 Team Members 
+**### GPS ANDROID **
+
+
+**### Group 2 Team Members **
 
 * Victoria Tarver 
 * Sara Abdallah 
