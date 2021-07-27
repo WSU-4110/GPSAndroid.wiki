@@ -1,6 +1,6 @@
 ## Installation.md
 
-System Requirements 
+--System Requirements 
 Android Studio is required. Add the Google Play services SDK to Android Studio. The Maps SDK for Android is distributed as part of the Google Play services SDK, which you can add through the SDK Manager. To run an app that uses the Maps SDK for Android, you must deploy it to an Android device or Android emulator that is based on Android 4.0 or higher and includes the Google APIs.
 
 To install Android Studio on Windows:
