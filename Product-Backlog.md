@@ -12,8 +12,5 @@
 * FR9. Current Location 
 
 ## Sprint 3: 
-* 
-* 
-* 
-* 
+
 
