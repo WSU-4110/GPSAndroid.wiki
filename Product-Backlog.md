@@ -13,4 +13,9 @@
 
 ## Sprint 3: 
 
-
+Register User, Verify Email, Login, Reset Password, Welcome Page
+Search bar
+Current location of user
+Drop down menu of locations 
+locations of buildings on map 
+Cluster marker 
